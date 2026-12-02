@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Monochrome Media Control
+Type=Application
+Exec=cosmic-applet-monochrome-mediacontrol
+Icon=folder-music-symbolic
+Terminal=false
+NoDisplay=true
+Categories=Utility;COSMIC;
+X-CosmicApplet=true
+X-CosmicHoverPopup=Auto
