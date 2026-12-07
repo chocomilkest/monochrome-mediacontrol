@@ -1,3 +1,5 @@
+// TODO: move everything to its own file please
+
 use cosmic::app::{Core, Task};
 use cosmic::cosmic_config::{self, CosmicConfigEntry, cosmic_config_derive::CosmicConfigEntry};
 use cosmic::iced::futures::{Stream, channel::mpsc};
