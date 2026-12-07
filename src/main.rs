@@ -194,7 +194,8 @@ impl Application for Applet {
                 widget::space().width(8),
                 widget::mouse_area(title)
                     .on_press(Message::TogglePopup)
-                    .on_right_press(Message::TogglePopup)
+                    .on_right_press(Message::TogglePopup),
+                widget::space().width(8),
             ]
         };
 
@@ -225,7 +226,7 @@ impl Application for Applet {
                 "Title symbol limit",
                 widget::row![
                     widget::slider(MIN..=MAX, config_limit, Message::UpdateTitleMaxLimit).width(128),
-                    widget::text((config_limit - TAKING_CHARACTERS).to_string())
+                    widget::text((config_limit - TAKING_CHARACTERS).to_string()).width(24)
                 ]
                 .spacing(8)
                 .align_y(iced::Alignment::Center),
